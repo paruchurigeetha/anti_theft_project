@@ -1,16 +1,28 @@
-# anti_theft_app
+# 🚨 Anti Theft App  
 
-A new Flutter project.
+A Flutter-based project designed to prevent unauthorized device access and ensure data safety.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features  
+- 🔍 Detects suspicious activities in real time  
+- 📱 Sends security alerts to the user  
+- 🌐 Works across multiple platforms (Android, Windows, Linux)  
+- 🔒 Focused on user privacy and protection  
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🧰 Tools & Technologies Used  
+- 🧠 **Flutter** — UI development  
+- ⚙️ **Dart** — Core logic  
+- ☁️ **Firebase** — Backend and authentication  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 📸 Screenshots  
+*(Add screenshots here once your app UI is ready)*  
+You can include images like this:
+```markdown
+![App Screenshot](link_to_image)
+
+
