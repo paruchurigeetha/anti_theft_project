@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "486584995472",
+    "project_id": "anti-theft-app-3ba95",
+    "storage_bucket": "anti-theft-app-3ba95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486584995472:android:ca4218060b0b04593c1215",
+        "android_client_info": {
+          "package_name": "com.example.anti_theft_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFvqgMeubHE8b1RHl7qI65PvLMvNZnsKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
